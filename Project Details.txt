@@ -1,0 +1,33 @@
+Bulk File Renamer
+
+Programming Language: Python 3.10+
+GUI Framework: Tkinter
+External Libraries: None required
+
+Software features
+- Bulk renaming: Rename multiple files simultaneously.
+- Prefix and suffix: Add custom text before or after filenames.
+- Find and replace: Replace specific words or characters.
+- Sequential numbering: Rename files as Photo_001.jpg, Photo_002.jpg, etc.
+- Case conversion: Convert filenames to uppercase, lowercase, or title case.
+- Regular expressions: Support advanced filename replacement patterns.
+- File filtering: Select files by extension.
+- Live preview: Review original and new filenames before applying changes.
+- Conflict detection: Prevent duplicate filenames and accidental overwriting.
+- Undo: Restore filenames from the most recent successful batch.
+- Extension protection: Preserve file extensions by default.
+- Activity logging: Track renaming operations and errors.
+- Cross-platform: Windows, Linux, and macOS.
+
+
+How to run the application
+1. Download and extract the ZIP file.
+2. Open the extracted folder in VS Code or a terminal.
+3. Run the following command:
+Bash
+python bulk_file_renamer.py
+
+4. Select a folder containing files.
+5. Configure the renaming rules.
+6. Click Preview Changes to review the new filenames.
+7. Click Rename Files to apply the changes.
